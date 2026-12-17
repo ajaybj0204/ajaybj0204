@@ -55,7 +55,7 @@ I'm a Bengaluru-based **business and payments operations** professional with **2
 |---|---|---|---|
 | **🧭 CareerFlow AI** | AI job-search platform: reads Gmail (read-only) and tracks every application automatically, tailors resumes truthfully, and fills application forms through a Chrome extension | Next.js, Supabase, Gmail API, Gemini, GitHub Actions | [Live](https://careerflow-ajaybj.vercel.app) · [Code](https://github.com/ajaybj0204/careerflow-ai) |
 | **🍛 Mane & Oggarane** | Restaurant ordering and customer-retention platform: menu to checkout to Razorpay or Oggattu Pay (my zero-fee direct-UPI checkout) to kitchen dashboard, with rewards and delivery rules | Next.js, Supabase, Razorpay, UPI, Google OAuth | [Live](https://mane-oggarane-staging-ajay-b-j.vercel.app) · [Code](https://github.com/ajaybj0204/mane-oggarane-staging) |
-| **🛍️ ExploreXDeals** | Live online store for ExploreX Wear (own-brand activewear) and ExploreX Tech (gadgets): 3D hero, one cart, Razorpay and COD, coupons, reviews with approval, abandoned-cart reminders, Shiprocket shipping and order tracking, admin dashboard with invoices | Next.js 16, Tailwind 4, Three.js (React Three Fiber), Supabase, Razorpay, Shiprocket | [Live](https://explorexdeals.com) |
+| **🛍️ ExploreXDeals** | Live online store for ExploreX Wear (own-brand activewear) and ExploreX Tech (gadgets): 3D product carousel, combo offers, one cart, Razorpay and COD, phone/email login, coupons, reviews with approval, Shiprocket shipping and tracking, admin with invoices and Excel product import, installable app, nightly backups | Next.js 16, Tailwind 4, Motion, Supabase, Razorpay, Shiprocket, GitHub Actions | [Live](https://explorexdeals.com) |
 | **💪 FITORA** | Full-stack fitness app: smart workout logger that suggests next weights, Gemini AI coach and Indian food logging, phone reminders, gym owner tools (fees, WhatsApp/UPI links, QR check-in, reports), Android app, 5 languages | React, TypeScript, Firebase (Auth, Firestore, FCM), Gemini, Vercel functions, Android TWA | [Live](https://fit-mate-coral.vercel.app) · [Code](https://github.com/ajaybj0204/FitMate) |
 | **🌐 Portfolio** | My portfolio with case studies, a data lab and animated UI | Next.js, TypeScript, Tailwind | [Live](https://ajay-bj-portfolio.netlify.app) · [Code](https://github.com/ajaybj0204/ajay-portfolio) |
 
@@ -99,7 +99,7 @@ I'm a Bengaluru-based **business and payments operations** professional with **2
   <a href="https://linkedin.com/in/ajay-b-j"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://ajay-bj-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:ajaybj0204@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.explorexdeals.com"><img src="https://img.shields.io/badge/ExploreXDeals-F97316?style=for-the-badge&logo=shopify&logoColor=white" alt="ExploreXDeals" /></a>
+  <a href="https://explorexdeals.com"><img src="https://img.shields.io/badge/ExploreXDeals-F97316?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="ExploreXDeals" /></a>
 </p>
 
 <p align="center"><b>Let's build something useful together.</b></p>
